@@ -1,0 +1,25 @@
+/write a program to swap two numbers without using third variable
+ //logic 
+// enter the values a and b
+// By using addition operation of a and b we have a value
+// by using subration operation of a and b we have b value
+// by using subration operation of a and b we have a value
+
+ 
+ int main()
+ {
+ int a,b;
+
+ printf("Enter the value of a:");
+ scanf("%d",a);
+ printf("Enter the value of b:");
+ scanf("%d",b);
+ a=a+b;
+ b=a-b;
+ a=a-b;
+
+ printf("Enter the swapping values:\n");
+ printf("a=%d"\n,a);
+ printf("b=%d"\n,b);
+ return0;
+ }
